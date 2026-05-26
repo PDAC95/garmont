@@ -10,3 +10,108 @@
     --garmont-gold: #C9A961;
     --garmont-muted: #7A7A82;
 }
+
+/* === Brand color overrides === */
+
+/* Buttons — gold accent on hover */
+.c-btn,
+.button-link {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.c-btn:hover span,
+.button-link:hover span {
+    color: var(--garmont-gold) !important;
+}
+
+/* Underlined inline links — gold accent */
+.link-underline {
+    transition: color 0.3s ease;
+}
+
+.link-underline:hover {
+    color: var(--garmont-gold) !important;
+}
+
+/* Social icons — gold accent on hover */
+.social-icon a:hover {
+    color: var(--garmont-gold) !important;
+}
+
+/* Section dividers — subtle gold */
+.dividerOT {
+    border-color: rgba(201, 169, 97, 0.2);
+}
+
+/* Stat numbers (Events Crafted, Years) — gold */
+.about-number-title,
+.facts-counter-number {
+    color: var(--garmont-gold);
+}
+
+/* Section subheading underline — gold */
+.section-subheading span::after {
+    background-color: var(--garmont-gold);
+}
+
+/* Form inputs — gold focus ring */
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+    border-color: var(--garmont-gold) !important;
+    outline: none;
+}
+
+/* Hero tagline — already inline-styled, but extra safety */
+.home-page-title + p {
+    color: var(--garmont-gold);
+}
+
+/* Skill bar progress — gold */
+.skillbar-bar {
+    background-color: var(--garmont-gold) !important;
+}
+
+/* Service hover heading — gold */
+.services-block:hover .service-heading,
+.services-block:hover .service-number-title {
+    color: var(--garmont-gold);
+}
+
+/* Portfolio hover overlay — slightly more gold tint */
+.hover-effect {
+    background-color: rgba(201, 169, 97, 0.15);
+}
+
+/* === Accessibility === */
+
+/* Improve focus visibility for keyboard navigation */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--garmont-gold);
+    outline-offset: 2px;
+}
+
+/* === Form result message === */
+#form-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    display: none;
+}
+#form-result.is-success {
+    display: block;
+    background: rgba(201, 169, 97, 0.15);
+    color: #C9A961;
+    border: 1px solid #C9A961;
+}
+#form-result.is-error {
+    display: block;
+    background: rgba(200, 60, 60, 0.1);
+    color: #c83c3c;
+    border: 1px solid #c83c3c;
+}
