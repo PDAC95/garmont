@@ -521,10 +521,10 @@
                             <!-- col start -->
                             <div class="col-lg-12">
                                 <h2 class="section-heading">
-                                    Get in touch
+                                    Request a Quote
                                 </h2>
                                 <p>
-                                    Promise, we won't stay silent
+                                    Tell us about your event — we'll get back to you within 24 hours.
                                 </p>
                             </div><!-- col end -->
                         </div><!-- row end -->
@@ -535,23 +535,45 @@
                                 <!-- contact form start -->
                                 <div id="contact-form">
                                     <form action="contact.php" id="form" method="post" name="send">
-                                        <!-- col start -->
-                                        <div class="col-sm-4 col-md-4 col-lg-4">
-                                            <input class="requiredField name" id="name" name="name" placeholder="Name" type="text">
-                                        </div><!-- col end -->
-                                        <!-- col start -->
-                                        <div class="col-sm-4 col-md-4 col-lg-4">
-                                            <input class="requiredField email" id="email" name="email" placeholder="Email" type="text">
-                                        </div><!-- col end -->
-                                        <!-- col start -->
-                                        <div class="col-sm-4 col-md-4 col-lg-4">
-                                            <input class="requiredField subject" id="subject" name="subject" placeholder="Subject" type="text">
-                                        </div><!-- col end -->
+                                        <!-- Honeypot field (anti-spam, hidden from users) -->
+                                        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;">
+
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <input class="requiredField name" id="name" name="name" placeholder="Full name *" type="text" required>
+                                        </div>
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <input class="requiredField email" id="email" name="email" placeholder="Email *" type="email" required>
+                                        </div>
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <input id="phone" name="phone" placeholder="Phone (optional)" type="tel">
+                                        </div>
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <select class="requiredField" id="event_type" name="event_type" required>
+                                                <option value="">Event type *</option>
+                                                <option value="Birthday">Birthday</option>
+                                                <option value="Baby Shower">Baby Shower &amp; Reveal</option>
+                                                <option value="Wedding">Wedding &amp; Anniversary</option>
+                                                <option value="Themed Party">Themed Party</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <input class="requiredField" id="event_date" name="event_date" placeholder="Event date *" type="date" required>
+                                        </div>
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <input id="event_location" name="event_location" placeholder="Event location (city)" type="text">
+                                        </div>
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <input id="guest_count" name="guest_count" placeholder="Estimated guest count" type="number" min="1" max="2000">
+                                        </div>
+                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                            <input id="budget" name="budget" placeholder="Approx budget (optional)" type="text">
+                                        </div>
                                         <div class="make-space">
-                                            <textarea class="requiredField message" id="message" name="message" placeholder="Message"></textarea>
+                                            <textarea class="requiredField message" id="message" name="message" placeholder="Tell us about your vision *" required></textarea>
                                         </div>
                                         <div>
-                                            <button class="c-btn fullwidth-liquid" id="submit" type="submit"><span>Submit</span></button>
+                                            <button class="c-btn fullwidth-liquid" id="submit" type="submit"><span>Request Quote</span></button>
                                         </div>
                                     </form>
                                 </div><!-- contact form end -->
