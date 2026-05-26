@@ -1,0 +1,12 @@
+/* ============================================
+   Garmont brand overrides
+   Loaded AFTER plugins.css and style.css
+   Only contains Garmont-specific color, button, and accent overrides.
+   ============================================ */
+
+:root {
+    --garmont-bg: #0F0F11;
+    --garmont-text: #F5F5F2;
+    --garmont-gold: #C9A961;
+    --garmont-muted: #7A7A82;
+}
