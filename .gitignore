@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Claude / dev tools
+.claude/
+
+# Per-site overrides (each subproject has its own .gitignore for site-specific items)
