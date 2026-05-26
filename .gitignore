@@ -10,5 +10,6 @@ desktop.ini
 
 # Claude / dev tools
 .claude/
+.playwright-mcp/
 
 # Per-site overrides (each subproject has its own .gitignore for site-specific items)
