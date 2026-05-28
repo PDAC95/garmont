@@ -136,6 +136,6 @@ try {
     error_log('[garmont contact form] ' . $mail->ErrorInfo);
     echo json_encode([
         'success' => false,
-        'error'   => 'Could not send. Please call (437) 225-0529 or email hello@garmontdecoration.com.'
+        'error'   => 'Could not send. Please call (437) 225-0529 or email hello@garmontdecorations.ca.'
     ]);
 }

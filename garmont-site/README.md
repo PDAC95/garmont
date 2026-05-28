@@ -18,7 +18,7 @@ Open `index.html` directly in a browser, or serve via PHP:
        composer require phpmailer/phpmailer
    Or upload `vendor/` manually if Composer is not available on Hostinger.
 4. Make sure `config.php` is NOT publicly accessible (Hostinger blocks .php files from direct read by default, plus an .htaccess rule is added).
-5. Send a test message via the contact form — confirm email arrives at `hello@garmontdecoration.com`.
+5. Send a test message via the contact form — confirm email arrives at `nanny@garmontdecorations.ca` (the destination configured in `to_email`).
 
 ## Contact form configuration
 
@@ -78,5 +78,5 @@ All marketing copy in `index.html` is provisional. To update: search for `<!-- R
 
 ### Social media URLs
 In `index.html`, update Instagram and Facebook URLs:
-- `https://instagram.com/garmontdecoration`
+- `https://www.instagram.com/garmont_decorations_`
 - `https://facebook.com/garmontdecoration`
