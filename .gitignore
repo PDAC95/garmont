@@ -10,5 +10,12 @@ desktop.ini
 
 # Claude / dev tools
 .claude/
+.playwright-mcp/
+
+# Dev artifacts at repo root (screenshots, local build zips)
+/*.png
+/*.zip
+/favicon.jpg
+/favicon.png
 
 # Per-site overrides (each subproject has its own .gitignore for site-specific items)

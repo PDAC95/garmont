@@ -1,0 +1,50 @@
+# ============================================================
+# Garmont — Apache config for Hostinger
+# ============================================================
+
+# Block direct access to sensitive files
+<FilesMatch "^(config\.php|config\.example\.php|composer\.json|composer\.lock|\.env|\.gitignore)$">
+    Require all denied
+</FilesMatch>
+
+# Block access to vendor/, fonts/ source files, etc. via direct URL
+RewriteEngine On
+RewriteRule ^vendor/ - [F,L]
+
+# Force HTTPS (uncomment AFTER you confirm SSL is active on Hostinger)
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Strip trailing slash from /index.html
+DirectoryIndex index.html index.php
+
+# Cache static assets aggressively (1 year)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpeg              "access plus 1 year"
+    ExpiresByType image/png               "access plus 1 year"
+    ExpiresByType image/webp              "access plus 1 year"
+    ExpiresByType image/svg+xml           "access plus 1 year"
+    ExpiresByType image/x-icon            "access plus 1 year"
+    ExpiresByType text/css                "access plus 1 month"
+    ExpiresByType application/javascript  "access plus 1 month"
+    ExpiresByType font/woff               "access plus 1 year"
+    ExpiresByType font/woff2              "access plus 1 year"
+    ExpiresByType application/font-woff   "access plus 1 year"
+    ExpiresByType application/font-woff2  "access plus 1 year"
+</IfModule>
+
+# Gzip compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Custom 404
+ErrorDocument 404 /index.html
